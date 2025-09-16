@@ -1,0 +1,6 @@
+streamlit==1.49.1
+pandas==2.3.2
+numpy==2.3.3
+matplotlib
+requests==2.32.5
+beautifulsoup4==4.12.3
